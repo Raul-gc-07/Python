@@ -1,2 +1,2 @@
-# JavaScript
-Proyectos de JavaScript que he realizado👑💖
+# Python
+Proyectos de Python que he realizado👑💖
